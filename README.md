@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:23](https://raw.githubusercontent.com/cuic19053-hue/yl-culture/main/media/demo.mp4)**　两场没重叠，怎么还缺三件？
+
+[![点击观看 12 戏楼与俱乐部 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-culture/main/media/demo.mp4)
+
+00:00 核对借用　·　00:26 加上整备　·　00:52 调整场次
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-culture/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **12 · 两场活动能共用这批物资吗**　打开项目后按 Alt + T。将第二场开场改到第 660 分钟。再增加 10 分钟整备，复核是否重新冲突。
 
 合成样例核对　初始缺 3 件。按时交接后不缺，加整备时间后再次短缺。试算可导出并在本机复算，不改写业务单据。
